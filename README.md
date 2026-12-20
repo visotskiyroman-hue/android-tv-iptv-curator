@@ -2,6 +2,20 @@
 
 Готовые проверенные плейлисты и минимальный набор утилит для Android TV-плееров (Verona / Televizo и совместимых). Без воды: плейлисты, проверка потоков, установка на ТВ.
 
+Репозиторий: https://github.com/visotskiyroman-hue/android-tv-iptv-curator
+
+Быстрая ссылка для плеера (можно вставить сразу в Verona / Televizo):
+
+```
+https://raw.githubusercontent.com/visotskiyroman-hue/android-tv-iptv-curator/main/playlists/verona-master.m3u
+```
+
+Детский плейлист:
+
+```
+https://raw.githubusercontent.com/visotskiyroman-hue/android-tv-iptv-curator/main/playlists/kids.m3u
+```
+
 ## Файлы
 
 - `playlists/verona-master.m3u` — основной плейлист, 2325 живых каналов из всех источников (без advertising/INFО).
