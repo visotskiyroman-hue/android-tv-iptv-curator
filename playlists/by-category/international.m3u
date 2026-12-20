@@ -1,0 +1,1165 @@
+#EXTM3U
+#EXTINF:-1 group-title="Казахстан",КТК
+https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
+#EXTINF:-1 group-title="Эфирные",Большая Азия
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Wink и другие часовые пояса",Евразия
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_EVRAZIY/variant.m3u8
+#EXTINF:-1 group-title="Казахстан",Abai TV
+https://abaitv-stream.qazcdn.com/abaitv/abaitv/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",Abai TV HD
+https://abaitv-stream.qazcdn.com/abaitv/abaitv/tracks-v4a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",Jibek Joly
+https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",БСТ
+http://bsttv.bonus-tv.ru:80/cdn/bst/playlist_sdhigh.m3u8
+#EXTINF:-1 group-title="Казахстан",БСТ HD
+http://bsttv.bonus-tv.ru:80/cdn/hdbst/playlist_hdhigh.m3u8
+#EXTINF:-1 group-title="Казахстан",Балапан ТВ
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные",Большая Азия
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v2a1/mono.m3u8
+#EXTINF:-1 group-title="Казахстан",КТК
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан",КТК HD
+http://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Казахстан",Казахстан
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",Казахстан HD
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v4a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",Казахстан International
+https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан",МИР Казахстан
+http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
+#EXTINF:-1 group-title="Казахстан",Новое ТВ
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан",Новое ТВ
+http://live.zhanafm.kz:8080/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b_output_0.m3u8
+#EXTINF:-1 group-title="Казахстан",Салям
+http://bsttv.bonus-tv.ru/cdn/salyam/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",Салям HD
+http://bsttv.bonus-tv.ru/cdn/salyamhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",ТНВ Планета
+http://planeta.mediacdn.ru/cdn/tnvplanet/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан",ТНВ Планета
+http://origin5.mediacdn.ru/live/tnvplaneta/index.m3u8
+#EXTINF:-1 group-title="Эфирные",ТРК Евразия
+http://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 group-title="Венгрия",16 TV Budapest
+https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Испания",324 NOTICIES
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/index.m3u8
+#EXTINF:-1 group-title="Арабские",4U TV
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Турция",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
+#EXTINF:-1 group-title="Латинская Америка",ADN Radio
+https://jireh-3-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/adntv/livestream2/chunks.m3u8
+#EXTINF:-1 group-title="Латинская Америка",AE Radio
+http://scl.edge.grupoz.cl/veideo/live/chunklist.m3u8
+#EXTINF:-1 group-title="Румыния",AS TV Bistrita
+https://netstreaming.eu/astv.m3u8
+#EXTINF:-1 group-title="США",ATXN
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/05.m3u8
+#EXTINF:-1 group-title="США",ATXN2
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/05.m3u8
+#EXTINF:-1 group-title="США",ATXN3
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/05.m3u8
+#EXTINF:-1 group-title="США",AWE TV
+https://awe-lg.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="Испания",Activa TV
+https://streamtv1.serviciospararadios.es/hls/activatv/index.m3u8
+#EXTINF:-1 group-title="Арабские",Afgahanistan International
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 group-title="Болгария",Agro TV BG
+https://restr2.bgtv.bg/agro/hls/agro.m3u8
+#EXTINF:-1 group-title="Румыния",Agro TV Romania
+http://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
+#EXTINF:-1 group-title="Турция",Aksu TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Al Arabiya
+https://av.alarabiya.net/alarabiapublish/alarabiya_1080p/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Al Arabiya Business
+https://av.alarabiya.net/alarabiapublish/aswaaq_720p/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Al Araby 2
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/alaraby2publish/alaraby2_source/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Al Hadath
+https://av.alarabiya.net/alarabiapublish/alhadath_1080p/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Al Jazeera Arabic
+https://live-hls-web-aja.getaj.net/AJA/01.m3u8
+#EXTINF:-1 group-title="Арабские",Al Jazeera Mubasher
+http://live-hls-web-ajm.getaj.net/AJM/01.m3u8
+#EXTINF:-1 group-title="Арабские",Al Khalij
+http://mn-nl.mncdn.com/khalij/khalij/chunklist.m3u8
+#EXTINF:-1 group-title="Арабские",Al Zahra
+http://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Alalam TV
+http://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 group-title="Румыния",Aleph Business
+https://stream-aleph.m.ro/Aleph/Alephbiz.stream_720p/chunklist.m3u8
+#EXTINF:-1 group-title="Румыния",Aleph News
+https://stream-aleph.m.ro/Aleph/Alephnewsmain.stream_720p/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Alex Berlin
+https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/chunklist_b4192000_slGER.m3u8
+#EXTINF:-1 group-title="Румыния",Alfa Omega TV
+https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Aliento Vision
+http://livestreamcdn.net:1935/Alientoenvivo/Alientoenvivo/chunklist.m3u8
+#EXTINF:-1 group-title="Франция",Alpe de Huez TV
+https://edge11.vedge.infomaniak.com/livecast/ik:adhtv/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Alto Adige
+https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
+#EXTINF:-1 group-title="США",Amazing Discoveries TV
+https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",America TV
+http://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 group-title="США",American Horrors TV
+http://107.167.7.162:8081/playlist/amhor/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Amman TV
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+#EXTINF:-1 group-title="Турция",Anadolu TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Antena 3 CNN
+https://live3vox.antenaplay.ro/a3free/a3free.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Antena Seis TV
+http://video1.azulstream.com:8080/antenaseistv/index.m3u8
+#EXTINF:-1 group-title="Венгрия",Apostol TV
+https://live.apostoltv.hu/live/index0.m3u8
+#EXTINF:-1 group-title="Азия",AsianBox
+https://cdn4.skygo.mn/live/disk1/AsianBOX/HLS-FTA/AsianBOX.m3u8
+#EXTINF:-1 group-title="США",Atlanta Channel
+http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Atomic TV
+https://atomic.streamnet.ro/atomictv.m3u8
+#EXTINF:-1 group-title="Румыния",Atomic TV Academy
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Autentic TV
+http://188.211.27.160:4001/
+#EXTINF:-1 group-title="Азия",Auto TV
+https://cdn4.skygo.mn/live/disk1/AutoTV/HLS-FTA/AutoTV.m3u8
+#EXTINF:-1 group-title="Великобритания",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 group-title="Арабские",BBC News Arabic
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv10/b=1604032/main.m3u8
+#EXTINF:-1 group-title="Франция",BFM
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM 2
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Alsace
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Business
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Dici Alpes du Sud
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Dici Haute Provence
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Grand Lille
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Grand Littoral
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Grands Reportages
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Lyon
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON//index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Marseille Provence
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Nice Cote Dazur
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Normandie
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFM Toulon Var
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Франция",BFMTV Tech & Co
+http://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 group-title="Германия",BR Panorama
+https://brevent.akamaized.net/hls/live/2028222/event_05/master.m3u8
+#EXTINF:-1 group-title="Турция",BRT 1
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Турция",BRT 2
+https://edge.kuzeykibrissmart.tv/brt2hd/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Франция",BX1
+https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTINF:-1 group-title="Венгрия",Balaton TV
+http://stream.iptvservice.eu/hls/balatontv.m3u8
+#EXTINF:-1 group-title="Румыния",Banat TV
+https://btv.ro/hls/banat-tv.m3u8
+#EXTINF:-1 group-title="США",Beach TV
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+#EXTINF:-1 group-title="США",Beach TV 2
+http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+#EXTINF:-1 group-title="США",Beach TV 3
+http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
+#EXTINF:-1 group-title="Турция",Bengu Turk
+https://ensonhaber-live.ercdn.net/benguturk/benguturk_720p.m3u8
+#EXTINF:-1 group-title="Турция",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
+#EXTINF:-1 group-title="Германия",Bibel TV Echt Jetzt
+http://bibeltv02.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Bibel TV Impuls
+http://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="США",Biz TV America
+https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/chunks.m3u8
+#EXTINF:-1 group-title="Великобритания",Bloomberg TV
+https://dai.google.com/linear/hls/event/BVlOmFGaTi6NpchccR14yA/master.m3u8
+#EXTINF:-1 group-title="Испания",Bon Dia TV
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/bitrate_3.m3u8
+#EXTINF:-1 group-title="Венгрия",Budapest TV
+https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/chunks.m3u8
+#EXTINF:-1 group-title="Азия",CCTN 47
+http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
+#EXTINF:-1 group-title="Латинская Америка",CDM TV
+https://627bb251f23c7.streamlock.net:444/CDMInternacional/CDMInternacional/chunklist.m3u8
+#EXTINF:-1 group-title="США",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="США",CTNi
+http://video1.getstreamhosting.com:1935/8226/8226/playlist.m3u8
+#EXTINF:-1 group-title="Азия",CTV Ca Mau
+http://tv.ctvcamau.vn/live/tv/tv.m3u8
+#EXTINF:-1 group-title="Италия",CafeTV24
+https://srvx1.selftv.video/cafe/smil:live/playlist.m3u8
+#EXTINF:-1 group-title="Испания",Canal 10 Mar del Plata
+http://g4.vxral-hor.transport.edge-access.net/a12/canal10mdq-100044_720p.m3u8
+#EXTINF:-1 group-title="Испания",Canal 33 Madrid
+http://media2.streambrothers.com:1935/8140/8140/playlist.m3u8
+#EXTINF:-1 group-title="Франция",Canal Alpha JU
+http://edge11.vedge.infomaniak.com/livecast/ik:canalalphaju/manifest.m3u8
+#EXTINF:-1 group-title="Франция",Canal Alpha NE
+http://edge11.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
+#EXTINF:-1 group-title="США",Canal Motor TV
+http://digicom.hls.iptvdc.com/motorstv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Испания",Canal Sur Andalucia 2
+https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Canale 3 Toscana
+https://stream12.xdevel.com/video0s976737-2667/stream/chunks.m3u8
+#EXTINF:-1 group-title="Азия",Cao Bang
+http://118.107.85.4:1935/live/smil:CRTV.smil/chunklist.m3u8
+#EXTINF:-1 group-title="США",Cartoon Network
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 group-title="США",Cartoonito
+https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 group-title="Бразилия",Catve TV
+http://5b33b873179a2.streamlock.net:1935/live/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",Catve TV 2
+http://5b33b873179a2.streamlock.net:1935/catve2/catve2/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",Catve TV Master
+http://5b33b873179a2.streamlock.net:1935/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Болгария",City TV (BG)
+https://tv.city.bg/play/tshls/citytv/3.m3u8
+#EXTINF:-1 group-title="Венгрия",City TV Hungary
+https://citytv.hu/playlist.m3u8
+#EXTINF:-1 group-title="Испания",Ciudad TV
+https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/chunklist.m3u8
+#EXTINF:-1 group-title="США",Classic Arts Showcase
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master_720p30.m3u8
+#EXTINF:-1 group-title="США",Classical Harmony
+https://cdn2.invivo.bg/CLASSICAL_HARMONY_APPS/index.m3u8
+#EXTINF:-1 group-title="Италия",Cmc TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="Болгария",Code Fashion TV
+https://cdn2.invivo.bg/Codefashion_5500/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Болгария",Code Health TV
+https://cdn2.invivo.bg/codehealth_test/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Румыния",Columna TV
+http://46.214.217.59:9001
+#EXTINF:-1 group-title="Италия",Company TV
+https://company.fluid.stream/CompanyTV/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Conecta TV
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 group-title="Румыния",Credo TV
+http://651c69fa2ff4e.streamlock.net:1935/ctv/livecredo/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Cremona 1
+http://cdn2.streamshow.it/cloud-cremona1/cremona1/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",DBM TV
+http://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+#EXTINF:-1 group-title="Франция",DIEU TV
+http://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
+#EXTINF:-1 group-title="Германия",DMF TV
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
+#EXTINF:-1 group-title="Турция",DREAM TV TURK
+http://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8
+#EXTINF:-1 group-title="Болгария",DSTV
+http://46.249.95.140:8081/hls/data.m3u8
+#EXTINF:-1 group-title="Венгрия",DTV (HU)
+https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",DW Arabic
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/stream05/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Великобритания",DW English
+http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Испания",DW Espanol
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Турция",Damar TV
+https://tvsms.club/tv.php?kanal=damar&file=.m3u8
+#EXTINF:-1 group-title="Венгрия",Dance Television
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:-1 group-title="Венгрия",Dance Television 2
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 group-title="Венгрия",Dance Television 3
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 group-title="Венгрия",Dance Television 7
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+#EXTINF:-1 group-title="Венгрия",Dance Television 8
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+#EXTINF:-1 group-title="Италия",Deejay TV
+https://streamcdnm4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Delta TV
+https://ms7.mx-cd.net/tv/334-4896404/DeltaTV.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Германия",Deluxe Music
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 group-title="Германия",Deluxe Music Rap
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 group-title="Турция",Deniz Postasi
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Digi 24
+https://edge-ar.rcs-rds.ro/digi24ar/hd.m3u8
+#EXTINF:-1 group-title="Испания",Dios Teve
+http://s.emisoras.tv:8080/diostevetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Испания",Dios Teve Kids
+http://s.emisoras.tv:8080/diostevekids/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Испания",Distrito TV
+https://nlb1-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/fragments/live-2000/index.m3u8
+#EXTINF:-1 group-title="Великобритания",Divine TV UK
+https://playout6multirtmp.tulix.tv/live6/Stream1/chunklist.m3u8
+#EXTINF:-1 group-title="США",Divine TV USA
+https://playout7multirtmp.tulix.tv/live21/Stream1/chunklist.m3u8
+#EXTINF:-1 group-title="Германия",Dokusat
+http://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS 1
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS 2
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS E
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS FM
+https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS Plus 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EBS Plus 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Азия",EDU TV
+https://cdn4.skygo.mn/live/disk1/Education/HLS-FTA/Education.m3u8
+#EXTINF:-1 group-title="Германия",ERZ TV
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
+#EXTINF:-1 group-title="Турция",ESTV TURK
+https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
+#EXTINF:-1 group-title="Испания",ETB 1
+http://multimedia.eitb.eus/live-content/etb1hd-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="Испания",ETB 2
+http://multimedia.eitb.eus/live-content/etb2hd-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="Испания",ETB Basque
+http://multimedia.eitb.eus/live-content/eitbbasque-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="Германия",EWTN Deutsch
+https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="Испания",EWTN Espana
+http://1654596987.rsc.cdn77.org/1654596987/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Италия",EWTN Europe
+http://1570515710.rsc.cdn77.org/1570515710/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Венгрия",EWTN Hungary
+https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
+#EXTINF:-1 group-title="Венгрия",Eger TV
+http://stream.tveger.hu:8010/live.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Errevuti TV
+https://stream10.xdevel.com/video0s977339-1877/stream/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Euro DNP
+http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Extra TV
+https://rst2.saiuzwebnetwork.it:8081/extratvlive/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Extrema Kids
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Extrema TV
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+#EXTINF:-1 group-title="Италия",FM Italia TV
+https://stream6.xdevel.com/video0s975817-1186/stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия",FS1
+http://stream.fs1.tv:8080/hls/webstream.m3u8
+#EXTINF:-1 group-title="Арабские",FX 2 Series
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Венгрия",Fehervar TV
+https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Finest TV
+http://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 group-title="США",Firstlight TV
+http://uni01rtmp.tulix.tv:1935/firstlight/firstlight.smil/chunklist_b900000_slen.m3u8
+#EXTINF:-1 group-title="Германия",Folketinget TV
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 group-title="США",Fox News Radio
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index_2692.m3u8
+#EXTINF:-1 group-title="США",Fox Weather
+https://247wlive.foxweather.com/stream/index_1280x720.m3u8
+#EXTINF:-1 group-title="Арабские",France 24 Arabic
+http://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Великобритания",France 24 English
+http://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Испания",France 24 Espanol
+http://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Франция",France 24
+http://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Германия",Franken Fernsehen TV
+https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="США",Fun Radio TV
+https://edge15.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+#EXTINF:-1 group-title="США",Fun Roads
+http://104.143.4.5:2080/funroads.m3u8
+#EXTINF:-1 group-title="США",GB News
+https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist/amg01076-lightningintern-gbnews-samsunguk/playlist.m3u8
+#EXTINF:-1 group-title="Азия",GCN24
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1 group-title="Испания",Galicia TV Europa
+https://crtvg-europa.flumotion.cloud/crtvg/europa_high/chunks.m3u8
+#EXTINF:-1 group-title="Испания",Galicia TV Xabarin
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/chunklist_b2200000.m3u8
+#EXTINF:-1 group-title="Испания",Garage TV
+http://stream1.sersat.com/hls/garagetv.m3u8
+#EXTINF:-1 group-title="Великобритания",Gemporia TV
+https://lo3.gemporia.com/abrgemporiaukgfx/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Великобритания",Global Fashion
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
+#EXTINF:-1 group-title="Великобритания",Global News
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
+#EXTINF:-1 group-title="Латинская Америка",HD 365
+http://netstreaming.eu/hd365.m3u8
+#EXTINF:-1 group-title="Германия",HSE 24
+http://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
+#EXTINF:-1 group-title="Германия",HSE 24 Extra
+http://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
+#EXTINF:-1 group-title="Германия",HSE 24 Trend
+http://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
+#EXTINF:-1 group-title="Турция",Haber 61 TV
+https://cdn1-haber61tv.yayin.com.tr/haber61tv/haber61tv/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",Haber Global
+https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
+#EXTINF:-1 group-title="Турция",Haber Turk
+https://ensonhaber-live.ercdn.net/haberturk/haberturk_720p.m3u8
+#EXTINF:-1 group-title="Турция",Hala London
+https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+#EXTINF:-1 group-title="Турция",Hala TV
+https://stream.panet.com/edge/halaTV/chunks.m3u8
+#EXTINF:-1 group-title="Германия",Handystar TV
+https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/stream1/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Hechos TV
+https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
+#EXTINF:-1 group-title="США",Hi Hop TV
+http://k4.usastreams.com/festivatelevision/HiHop/media.m3u8
+#EXTINF:-1 group-title="Испания",Hiru TV
+https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Hitradio OE3
+https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.m3u8
+#EXTINF:-1 group-title="Болгария",Hope Channel Bulgaria
+https://hc1.hopetv.bg/live/hopetv/playlist.m3u8
+#EXTINF:-1 group-title="США",Horse & Country
+https://hncfree-samsungau.amagi.tv/playlist720-p.m3u8
+#EXTINF:-1 group-title="Германия",Hr Fernsehen
+https://hrhls.akamaized.net/hls/live/2024525/hrhls/master.m3u8
+#EXTINF:-1 group-title="Франция",ILTV
+http://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Iasi TV Life
+http://tv.streambox.ro/hls/itv/index.m3u8
+#EXTINF:-1 group-title="Румыния",Impact TV (Romania)
+https://online.tvimpact.live/hls/impact_tv.m3u8
+#EXTINF:-1 group-title="Испания",Info HD
+https://netstreaming.eu/InfoHd.m3u8
+#EXTINF:-1 group-title="Франция",Info Sport+
+http://212.102.60.80/Infosport/index.m3u8
+#EXTINF:-1 group-title="Германия",Ingolstadt TV
+https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Intermedia TV
+http://83.103.150.208:8080/stream/ram/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Jordan Comedy
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Jordan Kitchen
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Jordan TV
+https://jrtv-live.ercdn.net/jordanhd/jordanhd_1080p.m3u8
+#EXTINF:-1 group-title="Болгария",Kanal 0 (BG)
+http://old.rn-tv.com/k0/stream.m3u8
+#EXTINF:-1 group-title="Турция",Kanal 23
+https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kanal 58
+https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:-1 group-title="Турция",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",Kanal D
+http://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 group-title="Турция",Kanal D Drama
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+#EXTINF:-1 group-title="Азия",Kanal Pi
+http://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 group-title="Германия",Kath TV
+https://vod.k-tv.org:8443/720p.m3u8
+#EXTINF:-1 group-title="Турция",Kayhan TV
+http://playout395.livestreamingcdn.com:1935/live/Stream1/playlist.m3u8
+#EXTINF:-1 group-title="США",Key TV
+http://media4.tripsmarter.com:1935/LiveTV/KTVHD/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",Kibris
+https://edge.kuzeykibrissmart.tv/kibristv/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kibris Ada TV
+https://edge.kuzeykibrissmart.tv/adatv/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kibris Genc TV
+https://edge.kuzeykibrissmart.tv/kibrisgenctv/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kibris Kanal T
+https://edge.kuzeykibrissmart.tv/kanalt/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Kibris Sim TV
+https://edge.kuzeykibrissmart.tv/simtv/bant1/chunks.m3u8
+#EXTINF:-1 group-title="Азия",Kien Giang TV
+http://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
+#EXTINF:-1 group-title="Азия",Kien Giang TV 2
+http://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
+#EXTINF:-1 group-title="Германия",Kika
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 group-title="Венгрия",Kincsem Park TV
+https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/chunks.m3u8
+#EXTINF:-1 group-title="Венгрия",Kincsem Park TV 2
+https://cloudfront44.lexanetwork.com:1344/xrelay/loverseny3.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Франция",Kiss Kiss
+https://59253971be783.streamlock.net/KissKissTV/KissKissTV.stream/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Kiss Kiss Italia
+https://59253971be783.streamlock.net/KKTV01/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Венгрия",Komaromi TV
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/chunks.m3u8
+#EXTINF:-1 group-title="Азия",Kpop TV 24
+https://live.24hrkpop.com/hls/2/stream.m3u8
+#EXTINF:-1 group-title="Турция",Kral Pop TV
+http://dygvideo.dygdigital.com/live/hls/puhukralpopdai?m3u8
+#EXTINF:-1 group-title="Азия",Kurdistan
+https://5a3ed7a72ed4b.streamlock.net/live/myStream/playlist.m3u8
+#EXTINF:-1 group-title="Азия",Kurdmax Show
+http://66.160.192.241:8080/kurdmaxshow/index.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Kuriakos
+http://w1.manasat.com:1935/ktv/ktv/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Kuriakos Cine
+http://w2.manasat.com:1935/kcine/kcine/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Kuriakos Kids
+http://w2.manasat.com:1935/kkids/kkids/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Kuriakos Music
+http://w2.manasat.com:1935/kmusic/kmusic/chunklist.m3u8
+#EXTINF:-1 group-title="Арабские",Kuwait 1
+https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Арабские",Kuwait 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="США",LA-X Radio Visual
+http://stream.eleden.com:1935/livelax/livelax/playlist.m3u8
+#EXTINF:-1 group-title="США",LN 24
+http://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
+#EXTINF:-1 group-title="Италия",LaC Network
+https://streamcdnb1-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8
+#EXTINF:-1 group-title="Италия",LaC OnAir
+https://streamcdnb4-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/100197/SOrBDPy/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",LaC TV
+https://streamcdnb4-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/chunklist_b3228000.m3u8
+#EXTINF:-1 group-title="Арабские",Lahore News
+https://vcdn.dunyanews.tv/lahorelive/_definst_/lnews_1/chunklist.m3u8
+#EXTINF:-1 group-title="Испания",Lena Radio TV
+http://5790d294af2dc.streamlock.net:1935/lenaratv/lenaratv/chunklist.m3u8
+#EXTINF:-1 group-title="Венгрия",Liceum TV
+https://stream.uni-eszterhazy.hu/live.m3u8
+#EXTINF:-1 group-title="Турция",Life TV Turk
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Light Channel TV DE
+https://streamer1.streamhost.org/salive/lctvde/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Lira TV Italia
+https://streamcdnb3-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/chunklist.m3u8
+#EXTINF:-1 group-title="США",Love Nature
+https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 group-title="США",Love World SAT
+https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США",Love World UK
+https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/chunklist_b546000_sleng.m3u8
+#EXTINF:-1 group-title="США",Love World USA
+https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/lwu.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Румыния",M9 TV Romania
+http://netstreaming.eu/m9tv.m3u8
+#EXTINF:-1 group-title="Арабские",MBC 3
+http://93.184.10.248/MBC3/index.m3u8
+#EXTINF:-1 group-title="Арабские",MBC 4
+http://93.184.10.248/MBC4/index.m3u8
+#EXTINF:-1 group-title="Турция",MC EU TV
+https://n2.burst.cdn.jetstre.am/session/450f4c594b612903b7d42d421fb93c21/sz/mceutv/wowza4/live/mc2/chunklist.m3u8
+#EXTINF:-1 group-title="Румыния",MDI TV
+http://188.173.32.4:2222
+#EXTINF:-1 group-title="Азия",MNB
+https://live.mnb.mn/hls/mnb.stream.m3u8
+#EXTINF:-1 group-title="Азия",MNB News
+https://live.mnb.mn/hls/mn2.stream.m3u8
+#EXTINF:-1 group-title="Азия",MNB Radio P3
+https://live.mnb.mn/hls/radio2.stream.m3u8
+#EXTINF:-1 group-title="Азия",MNB Sport
+https://live.mnb.mn/hls/mnb_sport.stream.m3u8
+#EXTINF:-1 group-title="Азия",MNB World
+https://live.mnb.mn/hls/mnb_world.stream.m3u8
+#EXTINF:-1 group-title="Арабские",Maah TV
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Болгария",Magic TV BG
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 group-title="Азия",Malchin TV
+https://cdn4.skygo.mn/live/disk1/Malchin/HLS-FTA/Malchin.m3u8
+#EXTINF:-1 group-title="США",Maria Vision
+http://1601580044.rsc.cdn77.org/live/_jcn_/PALMIAMI/chunklist.m3u8
+#EXTINF:-1 group-title="Франция",Matele
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1 group-title="Арабские",Medi1 Arabic
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/corp/83_medi1tv-arabic_g90v4ec_1080p/chunks_dvr.m3u8
+#EXTINF:-1 group-title="Франция",Medi1 Maghreb
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/corp/83_medi1tv-maghreb_jnbspmg_1080p/chunks_dvr.m3u8
+#EXTINF:-1 group-title="Арабские",Meta Film TV
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Румыния",Metropola TV
+https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
+#EXTINF:-1 group-title="Турция",Minika Cocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
+#EXTINF:-1 group-title="Турция",Minika Go
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
+#EXTINF:-1 group-title="США",Miracle Channel
+https://video.corcoplus.com/mclive/_definst_/smil:miraclechannel.smil/chunklist_w750013684_b3328000_sleng.m3u8
+#EXTINF:-1 group-title="Германия",More than Sports TV
+http://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 group-title="Великобритания",Movies Wedo
+https://movies4free-lg.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 group-title="Великобритания",Music TV 1
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 group-title="Великобритания",Music TV 2
+http://217.79.184.52/Nostalgia/index.m3u8
+#EXTINF:-1 group-title="Германия",NDR
+https://ndrint.akamaized.net/hls/live/2020766/ndr_int/master.m3u8
+#EXTINF:-1 group-title="Германия",NDR 1 Radio MV
+https://ndrvisualradiohls.akamaized.net/hls/live/2018951/ndrvr_mv_ndr1/master_720.m3u8
+#EXTINF:-1 group-title="Испания",NET TV
+http://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8
+#EXTINF:-1 group-title="США",NO TV
+http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
+#EXTINF:-1 group-title="Германия",NOA 4 Hamburg
+https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+#EXTINF:-1 group-title="Германия",NOA 4 Norderstedt
+https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
+#EXTINF:-1 group-title="Турция",NTV Turkey
+http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
+#EXTINF:-1 group-title="Франция",NW Info
+https://hls.newworldtv.com/nw-info/video/live_3.m3u8
+#EXTINF:-1 group-title="Франция",NW Info 2
+https://hls.newworldtv.com/nw-info-2/video/live_3.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Nasul TV
+https://live.nasul.tv/live/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 group-title="США",News Max 2
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 group-title="США",Newsmax 2 TV
+https://n2ctsota.akamaized.net/hls/live/2113130/Live_1/index.m3u8
+#EXTINF:-1 group-title="США",Nicktoons
+http://5.57.74.130/Nicktoons/index.m3u8
+#EXTINF:-1 group-title="Германия",Niederbayern TV Deggendorf
+https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Niederbayern TV Landshut
+https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Niederbayern TV Passau
+https://stream03.welocal.stream/stream/fhd-nbypassau_49171/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Nile Sport
+http://149.100.11.235:8080/NileSport/index.m3u8
+#EXTINF:-1 group-title="Германия",Nrwision TV
+http://fms.nrwision.de/live/livestreamHD.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия",OLD Series
+http://200.194.238.229:8383/live/oldseries/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",ONE TV Lebanon
+https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",OPEN Rotterdam
+https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",OPEN Rotterdam Podium
+http://ms10.mx-cd.net/tv/Podium_Rotterdam.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",ORTS
+http://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Германия",Okto TV
+https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="США",Oldies Hits
+http://video07.logicahost.com.br/oldieshits/oldieshits/chunklist.m3u8
+#EXTINF:-1 group-title="США",Olelo 49
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
+#EXTINF:-1 group-title="США",Olelo 55
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_013/chunklist.m3u8
+#EXTINF:-1 group-title="Арабские",Oman
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist_b4500000.m3u8
+#EXTINF:-1 group-title="Арабские",Oman Culture
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b2700000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Арабские",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b4500000.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep Flevoland
+http://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/2000/prog_index.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep Flevoland Radio
+http://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/radio/2000/prog_index.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep Hoeksche Waard
+https://ms7.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep P&M
+http://ms7.mx-cd.net/tv/153-840564/Omroep_Peel_en_Maas_TV.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep PIM
+http://ms7.mx-cd.net/dtv-10/137-567119/Omroep_PIM.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep Peelrand
+https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Omroep Tilburg TV
+http://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.stream/playlist.m3u8
+#EXTINF:-1 group-title="Испания",Onda Cadiz
+https://ondacadiztv.es:30443/octv/directo_multi/octv/directo_720p/chunks.m3u8
+#EXTINF:-1 group-title="Испания",Onda Novara TV
+https://585b674743bbb.streamlock.net/9006/9006/chunklist.m3u8
+#EXTINF:-1 group-title="Арабские",Orient TV Palestine
+http://htvint.mada.ps:8889//orient/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Венгрия",Oxygen Music
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:-1 group-title="Азия",PBC Tapesh
+http://iptv.tapesh.tv/tapesh/playlist_src/index.m3u8
+#EXTINF:-1 group-title="Азия",PBC Tapesh 2
+https://t2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="США",PBS America
+http://185.19.191.2:8094/PBS/index.m3u8
+#EXTINF:-1 group-title="Турция",POWER
+http://livetv.powerapp.com.tr/powerTV/powerhd.stream_1080p/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",POWER DANCE
+http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 group-title="Турция",POWER LOVE
+http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 group-title="Турция",POWER TURK
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",POWER TURK AKUSTIK
+http://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Palmeras TV
+http://play.agenciastreaming.com:8080/palmerastv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Арабские",Peace TV Bangla
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+#EXTINF:-1 group-title="Турция",Persiana 4 Turk
+https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Cinema
+https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Comedy
+https://comedyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Docs
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Family
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana HD
+https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Junior
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Korea
+https://korhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Азия",Arirang Korea
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Nostalgia
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Series
+https://onehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Турция",Persiana Turkiye
+https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Арабские",Persiana Vibe
+https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Болгария",Plovdivska Pravoslavna TV (BG)
+http://78.130.149.196:1935/live/pptv.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Азия",Prime Asia
+http://primeasia.selfip.net/Samsung/index.m3u8
+#EXTINF:-1 group-title="Италия",Primocanale
+https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/chunklist.m3u8
+#EXTINF:-1 group-title="Франция",Puissance TV
+https://edge11.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
+#EXTINF:-1 group-title="Нидерланды",Q Music (NL)
+https://live-streaming.dpgmedia.net/qmusic-nl-srt-y1xf5lha3ebd4eaq0tcup2rm6umy7/index.m3u8
+#EXTINF:-1 group-title="Германия",QVC 2 DE
+https://qvcde-voslive.akamaized.net/Content/HLS/Live/channel(a4433f54-ff00-9393-429b-9eac7a9fdd29)/variant.m3u8
+#EXTINF:-1 group-title="Италия",QVC Italia
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:-1 group-title="Германия",QVC Style DE
+https://qvcde-voslive.akamaized.net/Content/HLS/Live/channel(a76ed561-562f-455c-ef74-e20c46a090ef)/index.m3u8
+#EXTINF:-1 group-title="США",Quahz TV
+https://quahztv.akamaized.net/ch1_abr/playlist.m3u8
+#EXTINF:-1 group-title="США",Quahz TV Music
+https://quahztv.akamaized.net/ch2_abr/playlist.m3u8
+#EXTINF:-1 group-title="США",Qwest TV
+https://qwest-jazz-plex.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 group-title="Бразилия",RBA TV
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
+#EXTINF:-1 group-title="Румыния",RN TV
+http://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 1
+http://video07.logicahost.com.br/rssports01/rssports01/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 2
+http://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 3
+http://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 4
+http://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 5
+http://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 6
+http://video03.logicahost.com.br/rstv/rstv/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",RS News Sports 7
+http://video07.logicahost.com.br/rsnews01/rsnews01/playlist.m3u8
+#EXTINF:-1 group-title="США",RT
+http://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="Арабские",RT Arabic
+http://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="Германия",RT Deutsch
+http://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="Испания",RT Espanol
+http://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="Великобритания",RT Док (English)
+http://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5
+http://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Best
+https://streamcdng2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Bro & Sis
+https://streamcdng2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Caliente
+https://streamcdnb3-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Disco
+https://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Napule
+http://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTL 102.5 Traffic
+http://streamcdng6-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="Италия",RTP TV
+https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
+#EXTINF:-1 group-title="Италия",RTTR
+https://5f204aff97bee.streamlock.net/RTTRlive/livestream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Dordrecht
+http://ms7.mx-cd.net/dtv-02/107-475823/RTV_Dordrecht.stream/playlist.m3u8
+#EXTINF:-1 group-title="Польша",RTV HB
+https://prd-hometv-live-open.spectar.tv/ERO_1_083/576p/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Lansingerland
+https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Maastricht
+http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV NOF (WEB)
+http://593aed234297b.streamlock.net:1935/rtvnof2/live/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV NOF TV
+http://5ebd833552d56.streamlock.net:1935/rtvnof3/rtvnof3/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Vechtdal
+http://ms2.mx-cd.net/tv/81-334271/VechtdalTV.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Westerwolde
+http://media.rtvwesterwolde.nl/hls/live/index.m3u8
+#EXTINF:-1 group-title="Нидерланды",RTV Zulthe
+http://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Radio 10 (NL)
+https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index_1.m3u8
+#EXTINF:-1 group-title="Нидерланды",Radio 1Twente TV
+http://ms2.mx-cd.net/tv/198-989148/1Twente_TV.stream/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Radio 24 IT
+https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
+#EXTINF:-1 group-title="Нидерланды",Radio 350 (WEB)
+http://stream.radio350.nl/hls/radio350.m3u8
+#EXTINF:-1 group-title="Италия",Radio 538 (Webcam)
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index_1.m3u8
+#EXTINF:-1 group-title="Италия",Radio 60/70/80 TV
+https://5a1178b42cc03.streamlock.net/607080stream/607080stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды",Radio Accent TV
+https://ms2.mx-cd.net/tv/284-3222272/AccentTV.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Rai 1
+https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Rai 24
+https://rainews2-live.akamaized.net/hls/live/598327/rainews2/rainews2/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Rai 3
+https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Rapsodia TV
+http://92.86.248.141:8080/ram/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",Realitatea Plus TV
+http://stream.realitatea.net/realitatea/plus_md/medialist_7351611093486677382_hls.m3u8
+#EXTINF:-1 group-title="Румыния",Realitatea Sportiva
+http://stream.realitatea.net/realitatea/sportiva_md/medialist_7351611093486677382_hls.m3u8
+#EXTINF:-1 group-title="Румыния",Realitatea Star TV
+http://stream.realitatea.net/realitatea/star_md/medialist_7351611093486677382_hls.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Red ADvenir
+https://streamer1.streamhost.org/salive/GMIredadvenirm/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Red+ Noticias
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/06.m3u8
+#EXTINF:-1 group-title="Бразилия",Rede Bela Alianca TV
+http://streaming03.zas.media:1935/rbatv/rbatv/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Reggio TV
+http://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Regio 8 TV
+https://ms7.mx-cd.net/tv/71-475821/Regio8TV.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Regio TV Bodensee
+http://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Regio TV Stuttgart
+http://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Rete 8
+https://64b16f23efbee.streamlock.net/rete8/rete8/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Rete 8 Sport
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/chunklist.m3u8
+#EXTINF:-1 group-title="Великобритания",Reuters TV
+https://d2kjqd7acfrwt3.cloudfront.net/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Rotana Drama
+http://93.184.10.248/RotanaDrama/index.m3u8
+#EXTINF:-1 group-title="США",Runtime
+https://run-rt-us.otteravision.com/out/v1/336b14e0a931466f99386ae576d30a57/index_1.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Runtime Acao
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:-1 group-title="Испания",Runtime Comedia
+https://run-rc-es.otteravision.com/run/rc_es/rc_es_720.m3u8
+#EXTINF:-1 group-title="Бразилия",Runtime Crime
+https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
+#EXTINF:-1 group-title="Бразилия",Runtime Romance
+https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
+#EXTINF:-1 group-title="США",SPORTS GRID
+https://sportsgrid-plex.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="Германия",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/master-720p-3328.m3u8
+#EXTINF:-1 group-title="Турция",SUN TV
+https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8
+#EXTINF:-1 group-title="Германия",SWR 3
+https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master-720p-3328.m3u8
+#EXTINF:-1 group-title="Германия",SWR Dasding
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-720p-3328.m3u8
+#EXTINF:-1 group-title="Германия",Saarland TV 1
+http://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Saarland TV 2
+http://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Sachsen Eins
+https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Sachsen Fernsehen Chemnitz
+http://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Sachsen Fernsehen Dresden
+http://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",Sachsen Fernsehen Leipzig
+http://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",San Roque TV
+https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Sat 7 Arabic
+http://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
+#EXTINF:-1 group-title="Арабские",Sat 7 Kids
+http://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/sat7kidspublish/sat7kids_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="Турция",Sat 7 Turk
+http://svs.itworkscdn.net/sat7turklive/sat7turk.smil/sat7turkpublish/sat7turk_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="США",Scientology TV
+http://stream6.scientology.org/stream/hls_1920x1080_6000k.m3u8?offset=30
+#EXTINF:-1 group-title="Италия",Senato TV
+https://senato-live.morescreens.com/SENATO_1_001/1080p/chunklist.m3u8
+#EXTINF:-1 group-title="Арабские",Sharjah
+http://svs.itworkscdn.net/smc1live/smc1tv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Sharjah 2
+http://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Sharjah Alwousta TV
+http://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
+#EXTINF:-1 group-title="Арабские",Sharjah Kabla TV
+http://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 group-title="Азия",Shop Channel Japan
+https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",Show TV Turk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 group-title="Италия",Si Channel
+http://kadath.ivotv.it:8081/sichanneltv/live/chunks.m3u8
+#EXTINF:-1 group-title="Арабские",Sky News Arabia
+https://stream.skynewsarabia.com/hls/sna_720.m3u8
+#EXTINF:-1 group-title="Германия",Sonnenklar TV
+http://euvia.cdn.ses-ps.com/HLS-Live/stream1/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Турция",Star TV Turk
+http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
+#EXTINF:-1 group-title="Нидерланды",Streekstad Alkmaar
+http://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
+#EXTINF:-1 group-title="Нидерланды",Streekstad Dijk en Waard
+http://videostreams.streekstadcentraal.nl/hls/streekstad_dijkenwaard/streekstad_dijkenwaard.m3u8
+#EXTINF:-1 group-title="Румыния",Super TV Romania
+http://iptv.supertv.ro:8000/play/a001/index.m3u8
+#EXTINF:-1 group-title="Арабские",Syria TV
+http://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="Италия",T9 Italia
+http://streaming.softwarecreation.it:1935/tnove/tnove/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",TBMM
+http://meclistv-live.ercdn.net/meclistv/meclistv_720p.m3u8
+#EXTINF:-1 group-title="Азия",TBS Seoul
+http://cdntv.tbs.seoul.kr/tbs/_definst_/tbs_tv_web_720.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",TELE UNO
+http://tv2.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:-1 group-title="Италия",TELETUTTO
+http://streamcdnb2-3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S55287570/tq6PELOcQoAf/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",TELETUTTO 2
+http://streamcdnb4-3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S75141837/T3wd5WoxAo4B/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",TELETUTTO 24
+http://streamcdnb2-3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S64637685/c2e0XXmwILE9/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",TEVE 2
+http://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/track_4_1000/playlist.m3u8
+#EXTINF:-1 group-title="Турция",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 group-title="Турция",TIVI 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
+#EXTINF:-1 group-title="Франция",TMC
+http://82.80.192.231/tmc/index.m3u8
+#EXTINF:-1 group-title="США",TRACE SPORT STARS
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="США",TRACE URBAN
+https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="Турция",TRT COCUK
+http://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Турция",TRT WORLD
+http://tv-trtworld.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Азия",TV BRICS (China)
+http://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания",TV BRICS (English)
+http://engbrics.mediacdn.ru/cdn/brics/english/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Испания",TV BRICS (Espanol)
+http://espbrics.mediacdn.ru/cdn/brics/spanish/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Польша",TV Kujawy (PL)
+http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
+#EXTINF:-1 group-title="Бразилия",TV Marajoara
+http://tv02.zas.media:1935/tvmarajoara/tvmarajoara/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия",TV Max Rio
+https://5cf4a2c2512a2.streamlock.net/tvmax/tvmax/chunklist.m3u8
+#EXTINF:-1 group-title="Польша",TV Noe
+https://n106.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/playlist.m3u8
+#EXTINF:-1 group-title="Испания",TV Nuevo Leon 28
+http://s5.mexside.net:1935/canal28/canal28/playlist.m3u8
+#EXTINF:-1 group-title="Германия",TV Oberfranken
+https://stream02.welocal.stream/stream/fhd-tvo_480355/stream_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Румыния",TV Plus Regional
+http://85.186.146.34:8080
+#EXTINF:-1 group-title="Франция",TV Rennes
+http://cdn.live.easybroadcast.io/abr_corp/54_tvr_vtucuxt/corp/54_tvr_vtucuxt_1080p/chunks.m3u8
+#EXTINF:-1 group-title="Италия",TV Sur Canal 14
+http://k20.usastreams.com:8080/tvsur/index.m3u8
+#EXTINF:-1 group-title="Болгария",TV1 BG
+https://tv1.cloudcdn.bg/temp/livestream-720p.m3u8
+#EXTINF:-1 group-title="Испания",TV3 Cat
+https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/index.m3u8
+#EXTINF:-1 group-title="Франция",TV5 Monde Info
+http://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 group-title="Италия",TV7 Benevento
+http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Азия",TV9 Mongolia
+https://cdn4.skygo.mn/live/disk1/TV9HD/HLS-FTA/TV9HD.m3u8
+#EXTINF:-1 group-title="Италия",TVA Vicenza
+http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
+#EXTINF:-1 group-title="Польша",TVDK
+http://5ca49f2417d90.streamlock.net/live/dolnykubin2/playlist.m3u8
+#EXTINF:-1 group-title="Азия",TVK Cambodia
+https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Азия",TVK2 Cambodia
+https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США",TVM3
+http://tvm3.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
+#EXTINF:-1 group-title="Польша",TVP World
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",TVR de Chile
+http://unlimited1-us.dps.live/tvr/tvr.smil/tvr/livestream1/chunks.m3u8
+#EXTINF:-1 group-title="Азия",TVRI Nasional
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional-avc1_2500000=10004-mp4a_96000_eng=20000.m3u8
+#EXTINF:-1 group-title="Азия",TVRI Sport
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD-avc1_2500000=10004-mp4a_96000_eng=20002.m3u8
+#EXTINF:-1 group-title="Азия",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld-avc1_2500000=10004-mp4a_96000=20002.m3u8
+#EXTINF:-1 group-title="Италия",TVRS
+http://cdn8.streamshow.it/cloud-tvrs/tvrs/chunklist.m3u8
+#EXTINF:-1 group-title="Турция",Tabii TV
+https://ceokzokgtd.fdc.ercdn.net/giuqlxwlrl/tabiitv/tabiitv.m3u8
+#EXTINF:-1 group-title="Германия",Tagesschau 24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8
+#EXTINF:-1 group-title="Германия",Tagesschau 24 Live
+https://tagesschau.akamaized.net/hls/live/2020116/tagesschau/tagesschau_2/master-720p-3328.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tele 13
+http://unlimited1-cl-isp.dps.live/t13radio/t13radio.smil/playlist_2000.m3u8
+#EXTINF:-1 group-title="Италия",Tele Pegaso
+https://stream10.xdevel.com/video0s977504-2067/stream/chunks.m3u8
+#EXTINF:-1 group-title="Латинская Америка",TeleRed
+http://k20.usastreams.com:8080/telered/index.m3u8
+#EXTINF:-1 group-title="Италия",Telechiara
+http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Telefriuli
+http://streamcdng20-5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Telegenova
+http://64b16f23efbee.streamlock.net:1935/telegenova/telegenova/chunklist.m3u8
+#EXTINF:-1 group-title="Италия",Telenord
+http://64b16f23efbee.streamlock.net:1935/telenord/telenord/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Teleromagna
+http://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Teleromagna Sport
+http://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Telesistema
+http://k20.usastreams.com:8080/telesistema/index.m3u8
+#EXTINF:-1 group-title="Италия",Ten TV Italia
+http://streamcdnb2-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/chunklist_b1728000.m3u8
+#EXTINF:-1 group-title="США",Tennis TV
+http://49.0.64.96:8007/TENNIS
+#EXTINF:-1 group-title="Италия",Top Latino Radio
+http://5cefcbf58ba2e.streamlock.net:1935/latino/latino.stream/playlist.m3u8
+#EXTINF:-1 group-title="Италия",Travel TV Italia
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tripotay Lakay
+http://server2.lakayonline.com/TripotayLakay/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tropical Moon Corazon TV
+https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/12.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tropical Moon Cultura TV
+https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/2.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tropical Moon Cumbia TV
+https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/5.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Tropical Moon Electro TV
+https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/19.m3u8
+#EXTINF:-1 group-title="Азия",UBS
+https://cdn4.skygo.mn/live/disk1/UBSHD/HLS-FTA/UBSHD.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Ulagos TV
+http://tv.ulagos.cl/web/live.m3u8
+#EXTINF:-1 group-title="Турция",Ulke TV
+https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
+#EXTINF:-1 group-title="Азия",Ulzii TV
+https://cdn4.skygo.mn/live/disk1/UlziiTV/HLS-FTA/UlziiTV.m3u8
+#EXTINF:-1 group-title="Италия",Umbria TV
+http://umbriatv.stream.rubidia.it:8080/live/umbriatv/chunks.m3u8
+#EXTINF:-1 group-title="Турция",Urfanatik TV
+https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
+#EXTINF:-1 group-title="Италия",VB33 TV
+https://64b16f23efbee.streamlock.net/tv33bz/tv33bz/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",VM Latino
+http://59ef525c24caa.streamlock.net:1935/vmtv/vmlatino/playlist.m3u8
+#EXTINF:-1 group-title="Испания",VTV
+http://unlimited1-us.dps.live/vtv/vtv.smil/vtv/livestream0/chunks.m3u8
+#EXTINF:-1 group-title="Италия",Vera TV
+http://cdn9.streamshow.it/cloud-veratv/veratv/chunklist.m3u8
+#EXTINF:-1 group-title="Испания",Videotour TV
+http://k4.usastreams.com/videotour/videotour/playlist.m3u8
+#EXTINF:-1 group-title="Испания",Vision Seis TV
+https://streaming.proceso.info:8888/vision6-web/stream.m3u8
+#EXTINF:-1 group-title="Германия",Volksmusik TV
+https://muc.iptv-playoutcenter.de/volksmusik/volksmusik.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",WDR Fernsehen
+https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_3328.m3u8
+#EXTINF:-1 group-title="США",WHT TV
+http://597865f6e4114.streamlock.net:1935/live/leseaorigin.stream_720p/playlist.m3u8
+#EXTINF:-1 group-title="США",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
+#EXTINF:-1 group-title="США",Warner Bros.TV
+https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
+#EXTINF:-1 group-title="Арабские",Watan TV
+https://rp.tactivemedia.com/watantv_source/live/chunks.m3u8
+#EXTINF:-1 group-title="Германия",Welt der Wunder
+http://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+#EXTINF:-1 group-title="Германия",XITE DE
+https://xite-rakuten.amagi.tv/720p-vtt/index.m3u8
+#EXTINF:-1 group-title="США",XPTV 2
+https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
+#EXTINF:-1 group-title="США",XPTV POP WORLD
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 group-title="США",XPTV US
+https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
+#EXTINF:-1 group-title="США",YTA TV
+https://yta.unitedteleports.tv/hls/YTA/720-HD/YTA-720SCTE35.m3u8
+#EXTINF:-1 group-title="Венгрия",Zalaegerszegi TV
+https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/chunks.m3u8
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Италия 4K
+https://river-4-473.rtbcdn.ru/hls-vod/4UD45OVYPx6d_KhmceFAPw/1798059395/2564/0x5000039ce8638861/c8aafbc7b0b34bebb6650b10f718c8db.mp4.m3u8?i=3840x2160_35524&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Украина 4K
+https://river-4-411.rtbcdn.ru/hls-vod/wT03oFZ0u7qhDgSQHvSl6w/1798059382/1889/0x5000c500e4dc0b83/08414c457fec4d4a9cb5a38cacd30aee.mp4.m3u8?i=3840x2160_19592&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Казахстан 4K
+https://river-4-456.rtbcdn.ru/hls-vod/fBWSu8qbmaJQmCWGMyUgkQ/1798059385/3310/0x5000c500e9be79f9/1286e9b3e6064e11a141cb8d5289ce62.mp4.m3u8?i=3840x2160_21172&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Венгрия 4K
+https://river-4-472.rtbcdn.ru/hls-vod/lgNgzBa7woxOutB3nbm8eA/1798059387/2610/0x5000039ce86a07dd/6a4ea26149e747f4a80ddf49368ebbdd.mp4.m3u8?i=3840x2160_25368&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Румыния 4K
+https://river-4-436.rtbcdn.ru/hls-vod/10AiCNhJIYqaREzSu_Hcaw/1798059407/2708/0x5000039ce83804ad/a8ccfe5450874c30a42ecfc0c4268e81.mp4.m3u8?i=3840x2160_18063&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Арабские Эмираты 4K
+https://river-4-481.rtbcdn.ru/hls-vod/yk--4HBChyVwvV5XNjkcpg/1798059399/2644/0x5000039ce838cfa5/35bbc97c1fe748ad802c0535daf1ed39.mp4.m3u8?i=3840x2160_12948&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Турция в 4K
+https://river-4-455.rtbcdn.ru/hls-vod/_wC3zXrjaiqO1a9APwpijg/1798059408/1848/0x5000cca2842313e4/1295d7750d224feba3eede8e73f16f7a.mp4.m3u8?i=3840x2160_25103&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Болгария 4K
+https://river-4-419.rtbcdn.ru/hls-vod/xpupurI4aizUWtjjRRl_VQ/1798059409/1895/0x5000c500e53979ec/b527c6a1a6084c1ba9202bb8b607f90d.mp4.m3u8?i=3840x2160_25379&streams=v1a1
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Германия в 4K
+https://river-4-403.rtbcdn.ru/hls-vod/dsctatj5YUQlE-PDMsQGug/1798059411/1776/0x5000c500c92079c7/b46cf235dbb14ddcbabe81d4f63a9fd4.mp4.m3u8?i=3840x2160_9532&streams=v1a1
+#EXTINF:-1 group-title="Rutube (VPN)",Большая азия
+https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=sp-j2r6d-jCr27KQx7Ch5Q&e=2097754096&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Евразия
+https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=WWgryMXoBm7G1GUxUCceIQ&e=2097754154&scheme=https
+#EXTINF:-1 group-title="Регионы",Евразия (Орск)
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_OTT_VLG_ORB_EVRAZIY/variant.m3u8

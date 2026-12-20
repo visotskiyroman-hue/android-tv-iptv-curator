@@ -1,0 +1,27 @@
+{
+  "sources": [
+    { "id": "veronatv", "url": "https://raw.githubusercontent.com/IPTVSHARED/VeronaTV/main/VeronaTV.m3u" },
+    { "id": "iptvorg-ru", "url": "https://iptv-org.github.io/iptv/countries/ru.m3u" },
+    { "id": "delta", "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV" },
+    { "id": "alfa", "url": "https://raw.githubusercontent.com/Karnei4/Karnei4.github.io/master/s/Mediacentr/Zabava-FREE-Karnei4.m3u" },
+    { "id": "eta", "url": "https://raw.githubusercontent.com/blackbirdstudiorus/LoganetXIPTV/main/LoganetXAll.m3u" }
+  ],
+  "check": {
+    "timeoutSec": 8,
+    "concurrency": 40,
+    "depth": 2,
+    "maxBytes": 524288
+  },
+  "junk": {
+    "groups": ["Тех поддержка", "ИНФО", "ПОДАРОК премиальный плейлист"],
+    "titleRe": "^(поддержка\\d*|подарок|смотри❗)",
+    "urlRe": "eltigrewrest|\\.mp4(\\?|$)"
+  },
+  "categories": {
+    "russia": "федеральн|эфирн|региональн|wink и другие|общие|республик",
+    "kids": "детск|kids|мульт",
+    "movies": "кино|сериал|кинозал|movie|series",
+    "sports": "спорт|sports?",
+    "music": "музык|music"
+  }
+}

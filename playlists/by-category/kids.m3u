@@ -1,0 +1,87 @@
+#EXTM3U
+#EXTINF:-1 group-title="Детские",СоюзМультфильм
+http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:-1 group-title="Детские",Чип и Дейл
+http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
+#EXTINF:-1 group-title="Эфирные",Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="Wink и другие часовые пояса",Карусель
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 group-title="Wink и другие часовые пояса",Карусель (+2)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
+#EXTINF:-1 group-title="Wink и другие часовые пояса",Карусель (+4)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
+#EXTINF:-1 group-title="Wink и другие часовые пояса",Карусель (+7)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Смотрим 100% Детское
+http://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089
+#EXTINF:-1 group-title="Кино и сериалы",Смотрим Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="Детские",Супергерои
+http://109.94.1.3:8080/132/index.m3u8
+#EXTINF:-1 group-title="Детские",Солнце
+http://217.114.191.150/Solnce/index.m3u8
+#EXTINF:-1 group-title="США",Cartoon Network
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 group-title="США",Cartoonito
+https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 group-title="Испания",Dios Teve Kids
+http://s.emisoras.tv:8080/diostevekids/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Азия",EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Extrema Kids
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/chunklist.m3u8
+#EXTINF:-1 group-title="Латинская Америка",Kuriakos Kids
+http://w2.manasat.com:1935/kkids/kkids/chunklist.m3u8
+#EXTINF:-1 group-title="США",Nicktoons
+http://5.57.74.130/Nicktoons/index.m3u8
+#EXTINF:-1 group-title="Арабские",Sat 7 Kids
+http://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/sat7kidspublish/sat7kids_source/chunks_dvr.m3u8
+#EXTINF:-1 group-title="Kids;Music",Baby Time (576p)
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 group-title="Kids",Carousel (1080p)
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 group-title="Kids",Carousel +4 (720p)
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 group-title="Kids",Cartoon Classics (Russia)
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 group-title="Kids",Smotrim 100% Detskoe (1080p)
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="4K VIDEO (VPN)",Детеныши Животных В 4К
+https://river-4-480.rtbcdn.ru/hls-vod/75bDyV5zyNR87jy3z24D5g/1798059412/1897/0x5000c500e4a02f9a/5481e2c1a8e5473c804cfbc908dd7899.mp4.m3u8?i=3840x2160_15516&streams=v1a1
+#EXTINF:-1 group-title="С сайтов (VPN)",Смотрим 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="Инт-тв (VPN)",Русский Детектив
+http://176.113.48.221:8986/45
+#EXTINF:-1 group-title="Инт-тв (VPN)",Мультиландия
+http://176.113.48.221:8986/69
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мультиландия
+http://arbiter.bolshoe.tv/?path=streaming/multimania/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA4OjA3OjAzIEFNJmhhc2hfdmFsdWU9WFpHcXovYVBTY1JocEFsd1dXSU9IZz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Большое ТВ (VPN)",Мультимузыка
+http://arbiter.bolshoe.tv/?path=streaming/strana/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA4OjA3OjAzIEFNJmhhc2hfdmFsdWU9WFpHcXovYVBTY1JocEFsd1dXSU9IZz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 group-title="Itv.uz (🇺🇿)",iTV Kids
+https://iptv.itv.uz/hls/live/t/fWGNK85wYuAynmR5lq5XyA/e/1797840431/u/0/4006/index.m3u8?ip=138.124.254.220
+#EXTINF:-1 group-title="Rutube (VPN)",Детективы каждый день
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=9yPpNyQwJ2eUpcK7Thz3-A&e=2097754115&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультимейшин
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=lkuYdeYhF_h9UiCEKzkMTw&e=2097754176&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультач
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=NCTJl-yqHYsxh-q_kKdMvA&e=2097754177&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультаташечки
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=8g2nxoDIItwbUr9S_DQFDg&e=2097754178&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Cartoon Network
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SWUg8xeQjSZcGmWH5JD-bw&e=2097754181&scheme=https
+#EXTINF:-1 group-title="Виктория (VPN 🇷🇺)",Карусель (+4)
+http://95.47.155.244:8001/play/a008
+#EXTINF:-1 group-title="Телевизор 24 (VPN)",Карусель
+https://streaming.thestream.cyou/live/232-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)",Канал Disney Онлайн
+http://kinowalk.hopto.org/kanaldisneyonline_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)",FoxKids-Remastered
+http://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)",Мультфильмы VHS
+http://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 group-title="Детские",Disney Channel
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
+#EXTINF:-1 group-title="Детям",Карусель (Архив)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8

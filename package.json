@@ -1,0 +1,16 @@
+{
+  "name": "android-tv-iptv-curator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pipeline that fetches public IPTV playlists, checks every stream for liveness, and builds clean themed M3U playlists ready for any Android TV player",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-playlists.mjs",
+    "check": "node tools/check-streams.mjs playlists/verona-master.m3u",
+    "serve": "node tools/serve.mjs playlists 8777"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
